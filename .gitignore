@@ -1,0 +1,41 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Build and installer outputs
+dist/
+build/
+*.egg-info/
+installer/
+release/
+artifacts/
+
+# Local runtime data and reports
+data/
+cache/
+logs/
+reports/
+backups/
+knowledge/
+assets/
+config/local/
+*.json.local
+
+# Secrets and local environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+
+# Temporary QA/profile/render outputs
+.qa/
+.cache/
+_*/
+.*_profile_*/
+*.tmp

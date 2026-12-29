@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>延时弹窗测试</title>
+<style>.popup-ad{position:fixed;left:25%;top:20%;width:480px;height:230px;background:white;border:6px solid #e33;z-index:99999;padding:24px}</style>
+</head><body>
+<main id="core-content"><h1>延时加载页面正文</h1><p>此处是必须保留的正常内容和网页链接。</p><a href="webview2_child_test.html">普通链接</a></main>
+<script>setTimeout(()=>{const p=document.createElement('div');p.className='popup-ad';p.setAttribute('data-ad','true');p.innerHTML='<button>取消</button><h2>下载App提示</h2><p>立即下载，推广内容</p>';document.body.appendChild(p);},1200);</script>
+</body></html>

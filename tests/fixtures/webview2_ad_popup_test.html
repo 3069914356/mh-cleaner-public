@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>广告弹窗清理测试</title>
+  <style>
+    body { font-family: sans-serif; margin: 30px; }
+    #core-content { min-height: 600px; padding: 20px; border: 2px solid #2866b1; }
+    .float-ad, .popup-ad {
+      position: fixed; z-index: 99999; background: #fff; border: 5px solid #f33;
+      box-shadow: 0 0 0 100vmax rgba(0,0,0,.55); padding: 24px;
+    }
+    .float-ad { right: 10px; top: 80px; width: 240px; }
+    .popup-ad { left: 30%; top: 25%; width: 420px; height: 190px; }
+  </style>
+</head>
+<body>
+  <main id="core-content">
+    <h1>正常攻略正文</h1>
+    <p>这是必须保留的装备、宝宝与修炼攻略正文，广告处理不能删除此区域。</p>
+    <img alt="正常正文图片" width="80" height="40"
+      src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40'%3E%3Crect width='80' height='40' fill='%232d6cdf'/%3E%3C/svg%3E">
+    <a id="normal-link" target="_blank" href="webview2_child_test.html">正常子页面链接</a>
+  </main>
+  <section class="float-ad" data-ad="true">
+    <button aria-label="关闭">×</button>
+    <strong>广告</strong><p>立即下载App，商业推广内容。</p>
+  </section>
+  <script>
+    setTimeout(() => {
+      const popup = document.createElement('section');
+      popup.className = 'popup-ad';
+      popup.setAttribute('data-advertisement', 'true');
+      popup.innerHTML = '<button title="稍后">稍后</button><h2>关注公众号</h2><p>扫码关注推广内容</p>';
+      document.body.appendChild(popup);
+      document.body.style.overflow = 'hidden';
+    }, 900);
+  </script>
+</body>
+</html>

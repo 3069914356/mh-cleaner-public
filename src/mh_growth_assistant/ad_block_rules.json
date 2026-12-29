@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "enabled_by_default": true,
+  "whitelisted_domains": [
+    "xyq.163.com"
+  ],
+  "blocked_domains": [
+    "doubleclick.net",
+    "googlesyndication.com",
+    "googleadservices.com"
+  ],
+  "blocked_url_keywords": [
+    "/popunder/",
+    "adservice",
+    "adclick",
+    "clickad",
+    "popupad"
+  ],
+  "explicit_ad_selectors": [
+    "[data-ad]",
+    "[data-advertisement]",
+    "[class~='advertisement']",
+    "[id~='advertisement']",
+    "[class*='ad-popup']",
+    "[id*='ad-popup']",
+    "[class*='popup-ad']",
+    "[id*='popup-ad']",
+    "[class*='float-ad']",
+    "[id*='float-ad']",
+    "[class*='floating-ad']",
+    "[id*='floating-ad']",
+    "[class*='download-app']",
+    "[id*='download-app']",
+    "iframe[src*='doubleclick']",
+    "iframe[src*='googlesyndication']",
+    "iframe[src*='adservice']"
+  ],
+  "ad_text_keywords": [
+    "广告",
+    "商业推广",
+    "推广内容",
+    "下载app",
+    "立即下载",
+    "关注公众号",
+    "扫码关注",
+    "营销活动"
+  ],
+  "close_texts": [
+    "关闭",
+    "×",
+    "✕",
+    "不再提示",
+    "稍后",
+    "取消"
+  ],
+  "important_text_keywords": [
+    "维护公告",
+    "系统公告",
+    "官方公告",
+    "安全提示",
+    "登录"
+  ]
+}

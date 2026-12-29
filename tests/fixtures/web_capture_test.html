@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="author" content="梦幻测试作者">
+  <title>召唤兽技能资料测试页</title>
+  <style>
+    body { margin: 0; font-family: "Microsoft YaHei", sans-serif; }
+    h1 { padding: 24px; }
+    .skill-list { padding: 0 28px; }
+    .skill-card { min-height: 650px; border-top: 1px solid #ccc; padding: 24px; box-sizing: border-box; }
+    .skill-card img { width: 72px; height: 72px; }
+    table { border-collapse: collapse; }
+    td, th { border: 1px solid #999; padding: 6px; }
+    .sticky { position: sticky; top: 0; background: #fff; padding: 8px; }
+  </style>
+</head>
+<body>
+  <div class="sticky">召唤兽技能导航（长截图时应只出现一次）</div>
+  <h1>召唤兽技能列表</h1>
+  <p><a id="skill-detail-link" href="webview2_child_test.html">查看高级连击详情</a></p>
+  <div class="skill-list" id="skill-list">
+    <article class="skill-card"><h2>高级连击</h2><img alt="高级连击图标" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Crect width='72' height='72' fill='%23f66'/%3E%3C/svg%3E"><p>有概率连续攻击两次，降低部分伤害结果。</p><table><tr><th>技能</th><th>用途</th></tr><tr><td>高级连击</td><td>攻宠</td></tr></table></article>
+    <article class="skill-card"><h2>高级必杀</h2><img alt="高级必杀图标" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Crect width='72' height='72' fill='%23f96'/%3E%3C/svg%3E"><p>提高物理攻击的必杀概率。</p></article>
+    <article class="skill-card"><h2>高级偷袭</h2><img alt="高级偷袭图标" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Crect width='72' height='72' fill='%23fc6'/%3E%3C/svg%3E"><p>提高物理伤害结果并避免反震。</p></article>
+    <article class="skill-card"><h2>高级神佑复生</h2><img alt="高级神佑复生图标" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Crect width='72' height='72' fill='%269'/%3E%3C/svg%3E"><p>死亡时有概率复活并恢复气血。</p></article>
+    <article class="skill-card"><h2>高级法术暴击</h2><img alt="高级法术暴击图标" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Crect width='72' height='72' fill='%239cf'/%3E%3C/svg%3E"><p>提高法术攻击的暴击概率。</p></article>
+    <article class="skill-card"><h2>高级魔之心</h2><img alt="高级魔之心图标" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Crect width='72' height='72' fill='%2399f'/%3E%3C/svg%3E"><p>提高法术伤害结果。</p></article>
+    <article class="skill-card"><h2>高级敏捷</h2><img alt="高级敏捷图标" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Crect width='72' height='72' fill='%23c9f'/%3E%3C/svg%3E"><p>提高召唤兽速度。</p></article>
+  </div>
+  <iframe id="qa-frame" title="同源资料框" src="webview2_child_test.html" style="display:block;width:800px;height:260px;margin:20px 28px;border:1px solid #999"></iframe>
+</body>
+</html>

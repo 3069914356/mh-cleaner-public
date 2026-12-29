@@ -1,0 +1,22 @@
+[project]
+name = "mh-cleaner"
+version = "1.2.0"
+description = "梦幻西游资料清洗器与长期账号投资AI顾问（账号卡片、提升方案与可信网页知识）"
+requires-python = ">=3.10"
+dependencies = [
+    "charset-normalizer>=3.4,<4",
+    "python-docx>=1.1,<2",
+    "pypdf>=6.10,<7",
+    "openpyxl>=3.1,<4",
+    "xlrd>=2.0,<3",
+    "openai>=2.0,<3",
+    "pywebview>=6.1,<7",
+    "pythonnet>=3.0,<4",
+    "numpy>=2.3,<3",
+    "Pillow>=12.2,<13",
+    "reportlab>=4.4,<5",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
